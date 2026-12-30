@@ -1,26 +1,20 @@
-"""Draws the project cards, the stack and the buttons of the profile.
+"""Draws the project cards of the profile.
 
-    python scripts/build_cards.py Profile_sanner/output <barlow>/files <simple-icons>/icons assets
+    python scripts/build_cards.py Profile_sanner/output <barlow>/files assets
 
 The LiDAR and point cloud cards use real scans from Profile_sanner.
-Icons: Simple Icons (CC0). Typeface: Barlow (OFL).
+Typeface: Barlow (OFL).
 """
-import re
 import sys
 from pathlib import Path
 
 import numpy as np
 from fontTools.ttLib import TTFont
 
-from build_header import THEMES, load, text
+from drawing import load, text
 
-CARD = {"light": ("#F3F7F6", "#C9D8D5"), "dark": ("#111C1F", "#2B3F42")}
-STACK = [
-    ("python", "Python"), ("javascript", "JavaScript"), ("typescript", "TypeScript"), ("react", "React"),
-    ("nodedotjs", "Node.js"), ("postgresql", "PostgreSQL"), ("docker", "Docker"), ("qgis", "QGIS"),
-    ("arcgis", "ArcGIS"), ("autodeskrevit", "Revit"), ("autocad", "AutoCAD"), ("espressif", "ESP32"),
-    ("raspberrypi", "Raspberry Pi"), ("mqtt", "MQTT"), ("influxdb", "InfluxDB"), ("grafana", "Grafana"),
-]
+THEMES = {"dark": ("#F1FFFC", "#9CC4BD", ["#FF8A5C", "#FFA552", "#FFC04D", "#7FE3B0", "#2EE6C8"])}
+CARD = {"dark": ("#04211E", "#1C5A52")}
 
 
 def points(px, py, color, r=2.6):
@@ -97,36 +91,9 @@ def card(name, clouds, F, theme, lang):
             f'<path fill="{soft}" d="{text(F["medium"], sub, 40, 388, 32)[0]}"/></svg>')
 
 
-def stack(icons, F, theme, mobile):
-    ink, soft, ramp = THEMES[theme]
-    cols, W, rh, s, fs = (4, 640, 128, 50, 23) if mobile else (8, 1280, 142, 54, 24)
-    cw = W / cols
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {rh * -(-len(STACK) // cols)}">']
-    for n, (slug, label) in enumerate(STACK):
-        cx, y = (n % cols + 0.5) * cw, (n // cols) * rh + 14
-        d = re.search(r' d="([^"]+)"', (icons / f"{slug}.svg").read_text())[1]
-        out.append(f'<path fill="{ink}" transform="translate({cx - s / 2} {y}) scale({s / 24})" d="{d}"/>'
-                   f'<path fill="{soft}" d="{text(F["medium"], label, cx, y + s + 32, fs, "middle")[0]}"/>')
-    return "".join(out) + "</svg>"
-
-
-def button(label, F):
-    _, w = text(F["bold"], label, 0, 0, 17)
-    W = round(w + 36)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="38" viewBox="0 0 {W} 38">'
-            f'<rect width="{W}" height="38" rx="8" fill="#006D71"/>'
-            f'<path fill="#fff" d="{text(F["bold"], label, W / 2, 25, 17, "middle")[0]}"/></svg>')
-
-
 if __name__ == "__main__":
-    clouds, fonts, icons, dest = map(Path, sys.argv[1:5])
+    clouds, fonts, dest = map(Path, sys.argv[1:4])
     F = {k: TTFont(fonts / f"barlow-latin-{w}-normal.woff2") for k, w in (("bold", 700), ("medium", 500))}
-    for theme in THEMES:
-        for name in CARDS:
-            for lang in ("en", "fr"):
-                (dest / f"card-{name}-{lang}-{theme}.svg").write_text(card(name, clouds, F, theme, lang))
-        for mobile in (False, True):
-            (dest / f"stack-{theme}{'-mobile' if mobile else ''}.svg").write_text(stack(icons, F, theme, mobile))
-    for slug, label in {"linkedin": "LinkedIn", "repos-en": "All repositories", "repos-fr": "Tous mes dépôts",
-                        "francais": "Lire en français", "english": "Read in English"}.items():
-        (dest / f"button-{slug}.svg").write_text(button(label, F))
+    for name in CARDS:
+        for lang in ("en", "fr"):
+            (dest / f"card-{name}-{lang}.svg").write_text(card(name, clouds, F, "dark", lang))
