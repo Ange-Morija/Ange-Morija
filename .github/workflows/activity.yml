@@ -1,0 +1,43 @@
+name: Update activity
+
+# Redraws the statistics panel and the contribution snake every day.
+# Uses the built-in token only: nothing to configure.
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/activity.yml, scripts/build_stats.py]
+
+permissions:
+  contents: write
+
+concurrency: activity
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Statistics panel
+        run: python3 scripts/build_stats.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Contribution snake
+        # v3.4.1, pinned to its commit
+        uses: Platane/snk/svg-only@e2cedf76a2c05b25d09a6428ded69727b497a700
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?color_snake=#E4002B&color_dots=#E1E8EC,#C5DDEC,#9CC6E0,#4A83AC,#16324A
+            assets/snake-dark.svg?color_snake=#E4002B&color_dots=#1B2A36,#2C587C,#4A83AC,#74A9CC,#C5DDEC
+      - name: Commit if something changed
+        run: |
+          git add assets/stats-*.svg assets/snake-*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update activity"
+          git push

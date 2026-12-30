@@ -1,204 +1,143 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ange-Morija KOUAMENAN — Geomatics, smart infrastructure and building operations" />
+<a href="https://github.com/Ange-Morija"><img src="https://komarev.com/ghpvc/?username=Ange-Morija&label=Profile%20views&color=16324A&style=flat" alt="Profile views" /></a>
+<a href="https://github.com/Ange-Morija?tab=followers"><img src="https://img.shields.io/github/followers/Ange-Morija?label=Followers&style=flat&logo=github&color=E4002B" alt="Followers" /></a>
+<img src="https://img.shields.io/badge/BASED%20IN-FRANCE-16324A?style=flat&labelColor=466278" alt="BASED IN FRANCE" />
+<img src="https://img.shields.io/badge/FOCUS-DIGITAL%20TWINS-E4002B?style=flat&labelColor=466278" alt="FOCUS DIGITAL TWINS" />
 </p>
+
+<img src="assets/panel-header-en.svg" width="100%" alt="Ange-Morija Kouamenan: digital twins, smart city, building intelligence, energy performance" />
+
+<img src="assets/panel-pipeline-en.svg" width="100%" alt="From the building to the city: 3D capture, BIM and sensors feed a digital twin that serves smart buildings, energy and the smart city" />
+
+## 👋 About me
+
+**Building Operations and Maintenance Engineer, Performance and Intelligence, at Artelia near Paris**
+
+I work where buildings, data and cities meet: digital twins that link the model to the field, so buildings run better and use less energy.
+
+- 🧊 **Digital twins:** I am building EcoTwin, which brings BIM, sensors and 3D together in the browser
+- 🏙️ **Smart city:** connected lighting, IoT and environmental data, with projects for Côte d'Ivoire and West Africa
+- 🏢 **Building intelligence:** technical audits, building automation, maintenance contracts and operating data
+- ⚡ **Energy performance:** monitoring and indicators, and currently studying measurement and verification (IPMVP)
+- 🎓 **Education:** civil engineering at ESTP Paris, digital twins at École des Ponts ParisTech
+- 🛠️ **On the side:** Geodemy, my small studio for point clouds and scan-to-BIM
+
+## 🌐 Find me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kouamenan-ange-morija/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white&labelColor=0B1A24" alt="LinkedIn" /></a>
-  <a href="https://github.com/Ange-Morija?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-14B8A6?style=flat&logo=github&labelColor=0B1A24" alt="Repositories" /></a>
-  <a href="https://github.com/Ange-Morija?tab=followers"><img src="https://img.shields.io/github/followers/Ange-Morija?style=flat&logo=github&label=Followers&color=DAAB3A&labelColor=0B1A24" alt="Followers" /></a>
-  <img src="https://img.shields.io/badge/Languages-FR%20%C2%B7%20EN-94A3B8?style=flat&labelColor=0B1A24" alt="French and English" />
+<a href="https://www.linkedin.com/in/kouamenan-ange-morija/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-E4002B?style=for-the-badge&labelColor=16324A" alt="LinkedIn" /></a>
+<a href="https://github.com/Ange-Morija?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-4A83AC?style=for-the-badge&logo=github&logoColor=white&labelColor=16324A" alt="REPOSITORIES" /></a>
+<a href="README.fr.md"><img src="https://img.shields.io/badge/LIRE%20EN-FRAN%C3%87AIS-E4002B?style=for-the-badge&labelColor=16324A" alt="LIRE EN FRANÇAIS" /></a>
 </p>
 
-<p align="center">
-  <a href="#-about">About</a> ·
-  <a href="#-what-i-do">What I do</a> ·
-  <a href="#-projects">Projects</a> ·
-  <a href="#-independent-initiatives">Initiatives</a> ·
-  <a href="#-home-lab">Lab</a> ·
-  <a href="#-toolbox">Toolbox</a> ·
-  <a href="#-now-learning">Learning</a> ·
-  <a href="#-en-français">Français</a>
-</p>
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-## 👋 About
-
-I'm **Ange-Morija**, a civil engineer turned **geomatics, smart‑infrastructure and building‑operations** engineer. I like the moment when a measurement taken in the field becomes a model, then a data stream, then a decision someone can act on.
-
-- 🏢 **Now** — joining **Artelia** (Nov 2026) as an *Operations & Maintenance Performance and Intelligence Engineer* for buildings: technical audits, maintenance contracts, performance monitoring in operation.
-- 💡 **Before** — Smart City project manager for **road tunnels at Comatelec Schréder**: ATS/TLA lighting control, Lumgate BUS networks, luminance meters, lighting scenes and commissioning.
-- 📐 **Roots** — surveying engineer and business manager at **QUARTA**, structural monitoring at **SOCOTEC Monitoring**: total station, GNSS, laser scanning, point clouds, 2D plans and BIM models.
-- 🎓 **Education** — civil engineering at **ESTP Paris**, digital twins at **École des Ponts ParisTech**.
-- 🌍 **Based in France**, Ivorian, with a strong focus on practical technology for **Côte d'Ivoire and West Africa**.
-- 🎯 **Next** — growing into a **Smart City Solution Architect**.
-
-<p align="center"><img src="assets/journey.svg" width="100%" alt="Career path from civil engineering to building operations, towards Smart City Solution Architect" /></p>
-
-## 🧭 What I do
-
-<p align="center"><img src="assets/pipeline.svg" width="100%" alt="Capture, model, connect, operate, improve" /></p>
-
-| Domain | In practice |
-| :--- | :--- |
-| **Reality capture & geomatics** | Total station, GNSS, LiDAR / 3D scanning, photogrammetry, point cloud QA, scan‑to‑BIM |
-| **BIM & digital twins** | Revit, IFC interoperability, model checking, linking models with live sensor data |
-| **Tunnel & smart lighting** | ATS/TLA programming, BUS scans, L20 luminance meters, threshold settings, inrush‑current measurement, commissioning |
-| **Building operations & maintenance** | Technical audits, tender documents, multi‑technical contracts, GTB/BMS, CMMS, KPIs and energy performance |
-| **Software & applied AI** | Python/JS tooling, dashboards, automation of engineering studies, LLM extraction from technical documents |
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-## 🛠 Projects
+## 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>📐 bimpy</h3>
-<p>Python CLI to inspect IFC files, extract properties, export spatial trees, batch‑process and merge models.</p>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/IFC-0F2A35?style=flat-square" alt="IFC" /></p>
-<a href="https://github.com/Ange-Morija/bimpy"><b>Repository →</b></a>
+<img src="assets/card-ecotwin-en.svg" width="100%" alt="ecotwin" />
+<p>My digital twin platform: a building model in 3D in the browser, next to its sensor readings and their history. In development, with demo data.</p>
+<p><img src="https://img.shields.io/badge/React-16324A?style=flat-square&logo=react&logoColor=9CC6E0" alt="React" /> <img src="https://img.shields.io/badge/FastAPI-16324A?style=flat-square&logo=fastapi&logoColor=9CC6E0" alt="FastAPI" /> <img src="https://img.shields.io/badge/xeokit-16324A?style=flat-square" alt="xeokit" /> <img src="https://img.shields.io/badge/InfluxDB-16324A?style=flat-square&logo=influxdb&logoColor=9CC6E0" alt="InfluxDB" /></p>
 </td>
 <td width="50%" valign="top">
-<h3>🏢 BIM Viewer</h3>
-<p>Browser‑based building model viewer on Autodesk Platform Services, with custom extensions and model data access.</p>
-<p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Node.js-417E38?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /></p>
-<a href="https://github.com/Ange-Morija/3d_model_viewer"><b>Repository →</b></a>
+<a href="https://github.com/Ange-Morija/3d_model_viewer"><img src="assets/card-viewer-en.svg" width="100%" alt="viewer" /></a>
+<p>Opens building models in the browser, with data tables, histograms and phasing.</p>
+<p><img src="https://img.shields.io/badge/JavaScript-16324A?style=flat-square&logo=javascript&logoColor=9CC6E0" alt="JavaScript" /> <img src="https://img.shields.io/badge/Node.js-16324A?style=flat-square&logo=nodedotjs&logoColor=9CC6E0" alt="Node.js" /> <img src="https://img.shields.io/badge/Autodesk%20Platform%20Services-16324A?style=flat-square&logo=autodesk&logoColor=9CC6E0" alt="Autodesk Platform Services" /></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🚘 LiDAR Vehicle Profiles</h3>
-<p>Turns LiDAR scans into 3D point clouds and measures vehicle dimensions in a simulated highway detection workflow.</p>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/LiDAR-0F2A35?style=flat-square" alt="LiDAR" /></p>
-<a href="https://github.com/Ange-Morija/Profile_sanner"><b>Repository →</b></a>
+<img src="assets/card-pays-vert-en.svg" width="100%" alt="pays-vert" />
+<p>Environmental observatory for Yamoussoukro: satellite vegetation data and field sensors. Pilot being designed.</p>
+<p><img src="https://img.shields.io/badge/LoRa-16324A?style=flat-square" alt="LoRa" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-16324A?style=flat-square&logo=raspberrypi&logoColor=9CC6E0" alt="Raspberry Pi" /> <img src="https://img.shields.io/badge/ESP32-16324A?style=flat-square&logo=espressif&logoColor=9CC6E0" alt="ESP32" /></p>
 </td>
 <td width="50%" valign="top">
-<h3>🌡️ Temperature & Humidity Monitoring</h3>
-<p>ESP32 sensor node streaming to InfluxDB, visualised through a Flask / Grafana dashboard.</p>
-<p><img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" /> <img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=flat-square&logo=influxdb&logoColor=white" alt="InfluxDB" /> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" /></p>
-<a href="https://github.com/Ange-Morija/Temp_Humidity_Monitoring"><b>Repository →</b></a>
+<a href="https://github.com/Ange-Morija/bimpy"><img src="assets/card-bimpy-en.svg" width="100%" alt="bimpy" /></a>
+<p>Reads IFC building models from the command line: counts elements, exports properties, merges files.</p>
+<p><img src="https://img.shields.io/badge/Python-16324A?style=flat-square&logo=python&logoColor=9CC6E0" alt="Python" /> <img src="https://img.shields.io/badge/IFC-16324A?style=flat-square" alt="IFC" /></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>☁️ Point Cloud Analysis Toolkit <sub><code>in progress</code></sub></h3>
-<p>Web tool for surveyors and BIM engineers: import LAS/LAZ/E57/PLY, clean, segment, measure, cut sections, compare scans and export to IFC or CSV.</p>
-<p><img src="https://img.shields.io/badge/Point_clouds-0F2A35?style=flat-square" alt="Point clouds" /> <img src="https://img.shields.io/badge/Web-0F2A35?style=flat-square" alt="Web" /></p>
+<a href="https://github.com/Ange-Morija/Profile_sanner"><img src="assets/card-lidar-en.svg" width="100%" alt="lidar" /></a>
+<p>Merges two laser scanners into a point cloud and measures each vehicle on the road.</p>
+<p><img src="https://img.shields.io/badge/Python-16324A?style=flat-square&logo=python&logoColor=9CC6E0" alt="Python" /> <img src="https://img.shields.io/badge/LiDAR-16324A?style=flat-square" alt="LiDAR" /></p>
 </td>
 <td width="50%" valign="top">
-<h3>🎓 Môya — website</h3>
-<p>Landing site for Môya, a pocket learning assistant concept (see below).</p>
-<p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" /></p>
-<a href="https://github.com/Ange-Morija/moya"><b>Repository →</b></a>
+<img src="assets/card-toolkit-en.svg" width="100%" alt="toolkit" />
+<p>Web tool to clean, segment, measure and compare scans. In development.</p>
+<p><img src="https://img.shields.io/badge/LiDAR-16324A?style=flat-square" alt="LiDAR" /> <img src="https://img.shields.io/badge/IFC%20%2F%20CSV-16324A?style=flat-square" alt="IFC / CSV" /></p>
 </td>
 </tr>
 </table>
 
-<p align="center"><a href="https://github.com/Ange-Morija?tab=repositories"><b>All public repositories →</b></a></p>
+## 🧰 Tech stack
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+**Digital twins and BIM**
 
-## 🚀 Independent initiatives
-
-| | Initiative | What it is | Stage |
-| :-: | :--- | :--- | :--- |
-| 🌐 | **Geodemy** | My engineering studio: point cloud processing, plans, scan‑to‑BIM, flatness control, BIM/IFC and training — delivered remotely | Active |
-| 🎓 | **Môya** | Offline, on‑device AI learning assistant for secondary‑school students in Africa — helps learners *reason*, not copy | Prototyping |
-| 🌿 | **Mon Pays Vert** | Environmental observatory pilot in Yamoussoukro: NDVI, water stress, LoRaWAN field sensors and a public dashboard | Concept / pilot |
-| 📚 | **Éclairer la ville intelligente** | Two‑volume technical book for engineers on public lighting and running a city through light | Writing |
-| 🏙️ | **#SmartCity series** | Editorial series on African smart cities, co‑written with peers | Ongoing |
-
-<sub>Personal projects, independent from my employers. "Stage" reflects intended scope, not released products.</sub>
-
-## 🧪 Home lab
-
-Where I test things before they reach a project.
-
-- **Lighting & IoT test bench** — DALI / D4i, Zhaga, NEMA, KNX, Modbus, Zigbee, LoRa and MQTT on Raspberry Pi Pico, ESP32 and Arduino.
-- **Self‑hosted server** — HP tower on Ubuntu with Nextcloud AIO, plus a Raspberry Pi NAS with its own file dashboard.
-- **Indoor air quality** — CO₂, TVOC and particulate sensing with ventilation alerts.
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-## 🧰 Toolbox
-
-**Code & web**
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-417E38?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+<img src="https://img.shields.io/badge/Revit-16324A?style=for-the-badge&logo=autodeskrevit&logoColor=9CC6E0" alt="Revit" />
+<img src="https://img.shields.io/badge/IFC-16324A?style=for-the-badge" alt="IFC" />
+<img src="https://img.shields.io/badge/xeokit-16324A?style=for-the-badge" alt="xeokit" />
+<img src="https://img.shields.io/badge/Autodesk%20Platform%20Services-16324A?style=for-the-badge&logo=autodesk&logoColor=9CC6E0" alt="Autodesk Platform Services" />
+<img src="https://img.shields.io/badge/AutoCAD-16324A?style=for-the-badge&logo=autocad&logoColor=9CC6E0" alt="AutoCAD" />
+<img src="https://img.shields.io/badge/CloudCompare-16324A?style=for-the-badge" alt="CloudCompare" />
 </p>
 
-**Data, IoT & infrastructure**
+**Sensors and data**
+
 <p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white" alt="InfluxDB" />
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-<img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
-<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/InfluxDB-16324A?style=for-the-badge&logo=influxdb&logoColor=9CC6E0" alt="InfluxDB" />
+<img src="https://img.shields.io/badge/Grafana-16324A?style=for-the-badge&logo=grafana&logoColor=9CC6E0" alt="Grafana" />
+<img src="https://img.shields.io/badge/MQTT-16324A?style=for-the-badge&logo=mqtt&logoColor=9CC6E0" alt="MQTT" />
+<img src="https://img.shields.io/badge/LoRa-16324A?style=for-the-badge" alt="LoRa" />
+<img src="https://img.shields.io/badge/ESP32-16324A?style=for-the-badge&logo=espressif&logoColor=9CC6E0" alt="ESP32" />
+<img src="https://img.shields.io/badge/Raspberry%20Pi-16324A?style=for-the-badge&logo=raspberrypi&logoColor=9CC6E0" alt="Raspberry Pi" />
 </p>
 
-**Engineering & spatial**
+**City and maps**
 
-| Area | Tools & formats |
-| :--- | :--- |
-| BIM & CAD | Revit · AutoCAD + AutoLISP · Covadis · Navisworks · InfraWorks · IFC |
-| Reality capture | CloudCompare · Register360 · Metashape · Faro scans · LAS/LAZ/E57 |
-| GIS | QGIS · ArcGIS · PostGIS · Web GIS |
-| Lighting & control | ATS/TLA · Lumgate BUS · L20 luminance meters · DALI / D4i |
-| Cloud | AWS · Azure |
+<p>
+<img src="https://img.shields.io/badge/QGIS-16324A?style=for-the-badge&logo=qgis&logoColor=9CC6E0" alt="QGIS" />
+<img src="https://img.shields.io/badge/ArcGIS-16324A?style=for-the-badge&logo=arcgis&logoColor=9CC6E0" alt="ArcGIS" />
+</p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+**Code**
 
-## 📈 Now learning
-
-- 🏢 **Building performance** — GTB/BMS integration, BACS decree, OPERAT / *Décret tertiaire*, IPMVP measurement & verification, OpenDSM.
-- 🤖 **Applied AI** — RAG, agents (LangGraph, MCP), evaluation; LLM extraction of tender documents with human validation.
-- 🧊 **3D & spatial AI** — point cloud segmentation and 3D deep learning.
-- 🌆 **Digital twins** for building and city operations, with a West‑African lens.
+<p>
+<img src="https://img.shields.io/badge/Python-16324A?style=for-the-badge&logo=python&logoColor=9CC6E0" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-16324A?style=for-the-badge&logo=typescript&logoColor=9CC6E0" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React-16324A?style=for-the-badge&logo=react&logoColor=9CC6E0" alt="React" />
+<img src="https://img.shields.io/badge/FastAPI-16324A?style=for-the-badge&logo=fastapi&logoColor=9CC6E0" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Node.js-16324A?style=for-the-badge&logo=nodedotjs&logoColor=9CC6E0" alt="Node.js" />
+<img src="https://img.shields.io/badge/PostgreSQL-16324A?style=for-the-badge&logo=postgresql&logoColor=9CC6E0" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Docker-16324A?style=for-the-badge&logo=docker&logoColor=9CC6E0" alt="Docker" />
+</p>
 
 ## 📊 GitHub activity
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ange-Morija&show_icons=true&hide_border=true&bg_color=0B1A24&title_color=5EEAD4&icon_color=DAAB3A&text_color=CBD5E1" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ange-Morija&layout=compact&hide_border=true&bg_color=0B1A24&title_color=5EEAD4&text_color=CBD5E1" alt="Top languages" />
-</p>
+<img src="assets/stats-en.svg" width="100%" alt="GitHub statistics" />
 
-<sub>Cards served by an external service; they may occasionally fail to load.</sub>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" /><img src="assets/snake-light.svg" width="100%" alt="Snake eating my GitHub contributions" /></picture>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+## 💻 From the field to the twin
 
-## 🇫🇷 En français
+<img src="assets/panel-work-en.svg" width="100%" alt="How I feed a digital twin: measure, model, operate" />
 
-<details open>
-<summary><b>Le parcours en quelques lignes</b></summary>
+## 🔭 Also in the works
 
-<br />
+- 🎓 **Môya:** offline pocket learning assistant for students in Africa (prototype)
+- 📚 **Éclairer la ville intelligente:** two-volume book on public lighting and connected cities (being written)
 
-Ingénieur **génie civil (ESTP Paris)**, formé aux **jumeaux numériques (École des Ponts)**, j'ai d'abord travaillé sur le terrain : **monitoring d'ouvrages chez SOCOTEC Monitoring**, puis **géomètre et chargé d'affaires chez QUARTA** (relevés, scan 3D, plans 2D, maquettes BIM).
+## 🧭 My path
 
-En 2026, j'ai été **chef de projets Smart City – Tunnels chez Comatelec Schréder** : automatismes ATS/TLA, réseaux BUS Lumgate, luminancemètres, scènes d'éclairage et mises en service.
+| When | What |
+| :--- | :--- |
+| Since Nov 2026 | Building operations and maintenance engineer, Artelia |
+| 2026 | Project manager, road tunnel lighting |
+| 2022 to 2026 | Surveying engineer, then business manager, QUARTA |
+| 2021 to 2022 | Surveyor, structural monitoring, SOCOTEC Monitoring |
 
-À partir de **novembre 2026**, je rejoins **Artelia** comme **ingénieur Performance & Intelligence d'Exploitation‑Maintenance** des bâtiments (AMO exploitation‑maintenance) : audits techniques, DCE/CCTP, marchés multitechniques, GTB, GMAO et suivi de la performance.
+<img src="assets/panel-axes-en.svg" width="100%" alt="My four fields: digital twins, smart city, building intelligence, energy performance" />
 
-En parallèle, je développe **Geodemy** (nuages de points, scan‑to‑BIM, IFC, formation), le projet éducatif **Môya**, l'observatoire environnemental **Mon Pays Vert** à Yamoussoukro et le livre **Éclairer la ville intelligente**.
-
-**Objectif : devenir Smart City Solution Architect** — avec la Côte d'Ivoire et l'Afrique de l'Ouest en ligne de mire.
-
-</details>
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-<p align="center">
-  <b>Measure reality · Structure information · Operate better</b><br />
-  <sub>Open to exchanges on BIM, geomatics, smart lighting, digital twins and building operations — find me on <a href="https://www.linkedin.com/in/kouamenan-ange-morija/">LinkedIn</a>.</sub>
-</p>
+<p align="center"><sub>Personal projects are independent of my employer.</sub></p>
