@@ -34,15 +34,23 @@ Je travaille là où se rencontrent le bâtiment, la donnée et la ville : des j
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/card-ecotwin-fr.svg" width="100%" alt="ecotwin" />
-<p>Ma plateforme de jumeau numérique : la maquette du bâtiment en 3D dans le navigateur, à côté des mesures de ses capteurs et de leur historique. En développement, avec des données de démonstration.</p>
-<p><img src="https://img.shields.io/badge/React-16324A?style=flat-square&logo=react&logoColor=9CC6E0" alt="React" /> <img src="https://img.shields.io/badge/FastAPI-16324A?style=flat-square&logo=fastapi&logoColor=9CC6E0" alt="FastAPI" /> <img src="https://img.shields.io/badge/xeokit-16324A?style=flat-square" alt="xeokit" /> <img src="https://img.shields.io/badge/InfluxDB-16324A?style=flat-square&logo=influxdb&logoColor=9CC6E0" alt="InfluxDB" /></p>
+<td colspan="2">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecotwin-dark.png" /><img src="assets/ecotwin-light.png" width="100%" alt="Atelier EcoTwin : un bâtiment schématique avec des mesures de température et de particules, un panneau de capteurs et une barre temporelle" /></picture>
+<h3>EcoTwin, ma plateforme de jumeau numérique</h3>
+<p>La maquette d’un bâtiment, à côté des mesures de ses capteurs et de leur historique. L’application s’utilise dans le navigateur, en clair ou en sombre. En développement : voici le mode démonstration, avec un bâtiment schématique et des mesures d’exemple.</p>
+<p><img src="https://img.shields.io/badge/React-16324A?style=flat-square&logo=react&logoColor=9CC6E0" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-16324A?style=flat-square&logo=typescript&logoColor=9CC6E0" alt="TypeScript" /> <img src="https://img.shields.io/badge/FastAPI-16324A?style=flat-square&logo=fastapi&logoColor=9CC6E0" alt="FastAPI" /> <img src="https://img.shields.io/badge/xeokit-16324A?style=flat-square" alt="xeokit" /> <img src="https://img.shields.io/badge/InfluxDB-16324A?style=flat-square&logo=influxdb&logoColor=9CC6E0" alt="InfluxDB" /></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Ange-Morija/3d_model_viewer"><img src="assets/card-viewer-fr.svg" width="100%" alt="viewer" /></a>
 <p>Ouvre des maquettes dans le navigateur, avec tableaux de données, histogrammes et phasage.</p>
 <p><img src="https://img.shields.io/badge/JavaScript-16324A?style=flat-square&logo=javascript&logoColor=9CC6E0" alt="JavaScript" /> <img src="https://img.shields.io/badge/Node.js-16324A?style=flat-square&logo=nodedotjs&logoColor=9CC6E0" alt="Node.js" /> <img src="https://img.shields.io/badge/Autodesk%20Platform%20Services-16324A?style=flat-square&logo=autodesk&logoColor=9CC6E0" alt="Autodesk Platform Services" /></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Ange-Morija/Temp_Humidity_Monitoring"><img src="assets/card-climate-fr.svg" width="100%" alt="climate" /></a>
+<p>Mesure la température et l'humidité d'une pièce, les envoie dans InfluxDB et les affiche dans Grafana.</p>
+<p><img src="https://img.shields.io/badge/ESP32-16324A?style=flat-square&logo=espressif&logoColor=9CC6E0" alt="ESP32" /> <img src="https://img.shields.io/badge/InfluxDB-16324A?style=flat-square&logo=influxdb&logoColor=9CC6E0" alt="InfluxDB" /> <img src="https://img.shields.io/badge/Grafana-16324A?style=flat-square&logo=grafana&logoColor=9CC6E0" alt="Grafana" /></p>
 </td>
 </tr>
 <tr>

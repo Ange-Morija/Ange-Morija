@@ -34,15 +34,23 @@ I work where buildings, data and cities meet: digital twins that link the model 
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/card-ecotwin-en.svg" width="100%" alt="ecotwin" />
-<p>My digital twin platform: a building model in 3D in the browser, next to its sensor readings and their history. In development, with demo data.</p>
-<p><img src="https://img.shields.io/badge/React-16324A?style=flat-square&logo=react&logoColor=9CC6E0" alt="React" /> <img src="https://img.shields.io/badge/FastAPI-16324A?style=flat-square&logo=fastapi&logoColor=9CC6E0" alt="FastAPI" /> <img src="https://img.shields.io/badge/xeokit-16324A?style=flat-square" alt="xeokit" /> <img src="https://img.shields.io/badge/InfluxDB-16324A?style=flat-square&logo=influxdb&logoColor=9CC6E0" alt="InfluxDB" /></p>
+<td colspan="2">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecotwin-dark.png" /><img src="assets/ecotwin-light.png" width="100%" alt="EcoTwin workspace: a schematic building with temperature and particle readings, a sensor panel and a timeline" /></picture>
+<h3>EcoTwin, my digital twin platform</h3>
+<p>A building model next to its sensor readings and their history. The app runs in the browser, in light or dark mode. In development: this is demo mode, with a schematic building and sample measurements.</p>
+<p><img src="https://img.shields.io/badge/React-16324A?style=flat-square&logo=react&logoColor=9CC6E0" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-16324A?style=flat-square&logo=typescript&logoColor=9CC6E0" alt="TypeScript" /> <img src="https://img.shields.io/badge/FastAPI-16324A?style=flat-square&logo=fastapi&logoColor=9CC6E0" alt="FastAPI" /> <img src="https://img.shields.io/badge/xeokit-16324A?style=flat-square" alt="xeokit" /> <img src="https://img.shields.io/badge/InfluxDB-16324A?style=flat-square&logo=influxdb&logoColor=9CC6E0" alt="InfluxDB" /></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Ange-Morija/3d_model_viewer"><img src="assets/card-viewer-en.svg" width="100%" alt="viewer" /></a>
 <p>Opens building models in the browser, with data tables, histograms and phasing.</p>
 <p><img src="https://img.shields.io/badge/JavaScript-16324A?style=flat-square&logo=javascript&logoColor=9CC6E0" alt="JavaScript" /> <img src="https://img.shields.io/badge/Node.js-16324A?style=flat-square&logo=nodedotjs&logoColor=9CC6E0" alt="Node.js" /> <img src="https://img.shields.io/badge/Autodesk%20Platform%20Services-16324A?style=flat-square&logo=autodesk&logoColor=9CC6E0" alt="Autodesk Platform Services" /></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Ange-Morija/Temp_Humidity_Monitoring"><img src="assets/card-climate-en.svg" width="100%" alt="climate" /></a>
+<p>Reads temperature and humidity in a room, sends them to InfluxDB and displays them in Grafana.</p>
+<p><img src="https://img.shields.io/badge/ESP32-16324A?style=flat-square&logo=espressif&logoColor=9CC6E0" alt="ESP32" /> <img src="https://img.shields.io/badge/InfluxDB-16324A?style=flat-square&logo=influxdb&logoColor=9CC6E0" alt="InfluxDB" /> <img src="https://img.shields.io/badge/Grafana-16324A?style=flat-square&logo=grafana&logoColor=9CC6E0" alt="Grafana" /></p>
 </td>
 </tr>
 <tr>

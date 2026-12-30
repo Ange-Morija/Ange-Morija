@@ -89,7 +89,7 @@ def chain(*names):
 
 
 CARDS = {
-    "ecotwin": ("EcoTwin", "Digital twin: BIM, sensors, web 3D", "Jumeau numérique : BIM, capteurs, 3D web", chain("cpu", "database", "boxes", "chart-line")),
+    "climate": ("Indoor climate", "ESP32 sensor to dashboard", "Du capteur ESP32 au tableau de bord", chain("thermometer", "radio", "database", "chart-line")),
     "pays-vert": ("Mon Pays Vert", "Environmental observatory, pilot", "Observatoire environnemental, pilote", chain("satellite", "radio", "leaf", "map-pin")),
     "bimpy": ("bimpy", "Python command line for IFC models", "Outil Python pour maquettes IFC", art_tree),
     "lidar": ("LiDAR vehicle profiles", "Measures trucks from laser scans", "Mesure des camions au laser", art_lidar),
