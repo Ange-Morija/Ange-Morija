@@ -1,6 +1,6 @@
 """Draws the project cards of the profile.
 
-    python scripts/build_cards.py Profile_sanner/output <barlow>/files assets
+    python scripts/build_cards.py Profile_sanner/output <barlow>/files <lucide>/icons assets
 
 The LiDAR and point cloud cards use real scans from Profile_sanner.
 Typeface: Barlow (OFL).
@@ -11,10 +11,13 @@ from pathlib import Path
 import numpy as np
 from fontTools.ttLib import TTFont
 
+from build_panels import icon
+import build_panels
 from drawing import load, text
 
-THEMES = {"dark": ("#F1FFFC", "#9CC4BD", ["#FF8A5C", "#FFA552", "#FFC04D", "#7FE3B0", "#2EE6C8"])}
-CARD = {"dark": ("#04211E", "#1C5A52")}
+THEMES = {"polar": ("#16324A", "#466278", ["#16324A", "#2C587C", "#4A83AC", "#74A9CC", "#9CC6E0"])}
+RED = "#E4002B"
+CARD = {"polar": ("#F1F3F4", "#9CC6E0")}
 
 
 def points(px, py, color, r=2.6):
@@ -56,7 +59,7 @@ def art_tree(clouds, F, theme):
     out = []
     for n, name in enumerate(["IfcProject", "IfcSite", "IfcBuilding", "IfcBuildingStorey", "IfcWall"]):
         x, y = 44 + n * 62, 62 + n * 48
-        out.append(f'<path fill="{ramp[4 - n]}" d="{text(F["medium"], name, x, y, 32)[0]}"/>')
+        out.append(f'<path fill="{RED if n == 2 else ink}" d="{text(F["medium"], name, x, y, 32)[0]}"/>')
         if n:
             out.append(f'<path fill="none" stroke="{soft}" stroke-width="2" d="M{x - 48} {y - 38}V{y - 11}H{x - 10}"/>')
     return "".join(out)
@@ -72,7 +75,22 @@ def art_floors(clouds, F, theme):
     return "".join(out)
 
 
+def chain(*names):
+    """Four linked steps, the third one in red."""
+    def art(clouds, F, theme):
+        ink, soft, ramp = THEMES[theme]
+        out = [f'<path d="M96 160H704" stroke="{ramp[4]}" stroke-width="5" stroke-dasharray="3 12" stroke-linecap="round"/>']
+        for n, name in enumerate(names):
+            x, hot = 40 + n * 196, n == 2
+            out.append(f'<rect x="{x}" y="94" width="132" height="132" rx="14" fill="{RED if hot else "#FFFFFF"}" stroke="{RED if hot else ramp[4]}" stroke-width="4"/>'
+                       + icon(name, x + 33, 127, 66, "#FFFFFF" if hot else ink))
+        return "".join(out)
+    return art
+
+
 CARDS = {
+    "ecotwin": ("EcoTwin", "Digital twin: BIM, sensors, web 3D", "Jumeau numérique : BIM, capteurs, 3D web", chain("cpu", "database", "boxes", "chart-line")),
+    "pays-vert": ("Mon Pays Vert", "Environmental observatory, pilot", "Observatoire environnemental, pilote", chain("satellite", "radio", "leaf", "map-pin")),
     "bimpy": ("bimpy", "Python command line for IFC models", "Outil Python pour maquettes IFC", art_tree),
     "lidar": ("LiDAR vehicle profiles", "Measures trucks from laser scans", "Mesure des camions au laser", art_lidar),
     "viewer": ("BIM viewer", "Building models in the browser", "Des maquettes dans le navigateur", art_floors),
@@ -92,8 +110,8 @@ def card(name, clouds, F, theme, lang):
 
 
 if __name__ == "__main__":
-    clouds, fonts, dest = map(Path, sys.argv[1:4])
+    clouds, fonts, build_panels.ICONS, dest = map(Path, sys.argv[1:5])
     F = {k: TTFont(fonts / f"barlow-latin-{w}-normal.woff2") for k, w in (("bold", 700), ("medium", 500))}
     for name in CARDS:
         for lang in ("en", "fr"):
-            (dest / f"card-{name}-{lang}.svg").write_text(card(name, clouds, F, "dark", lang))
+            (dest / f"card-{name}-{lang}.svg").write_text(card(name, clouds, F, "polar", lang))

@@ -65,22 +65,19 @@ def draw(days, lang):
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" role="img" aria-label="{title}" font-family="Segoe UI,Helvetica,Arial,sans-serif">'
         '<style>.b{transform-box:fill-box;transform-origin:bottom;animation:g 1.2s ease-out backwards}@keyframes g{from{transform:scaleY(0)}}'
         '@media(prefers-reduced-motion:reduce){.b{animation:none}}</style>'
-        '<defs><radialGradient id="g" cx=".78" cy=".35" r=".8"><stop stop-color="#0B4A44"/><stop offset=".55" stop-color="#062522"/><stop offset="1" stop-color="#03110F"/></radialGradient>'
-        '<linearGradient id="h" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#FF8A5C"/><stop offset=".5" stop-color="#FFC04D"/><stop offset="1" stop-color="#2EE6C8"/></linearGradient></defs>'
-        '<rect width="1200" height="500" rx="20" fill="url(#g)"/>'
-        '<path d="M14 48V14H48M1152 14H1186V48M14 452V486H48M1152 486H1186V452" fill="none" stroke="#2EE6C8" stroke-width="4"/>'
-        f'<text x="50" y="82" font-size="44" font-weight="700" fill="#F1FFFC">{title}</text><text x="50" y="122" font-size="25" fill="#9CC4BD">{sub}</text>'
+        '<rect x="1.5" y="1.5" width="1197" height="497" rx="19" fill="#F1F3F4" stroke="#9CC6E0" stroke-width="3"/>'
+        f'<text x="50" y="82" font-size="44" font-weight="700" fill="#16324A">{title}</text><text x="50" y="122" font-size="25" fill="#466278">{sub}</text>'
     ]
-    for n, (v, label, c) in enumerate(zip(values, (total_l, cur_l, best_l), ("#2EE6C8", "#FFC04D", "#FF8A5C"))):
+    for n, (v, label, c) in enumerate(zip(values, (total_l, cur_l, best_l), ("#E4002B", "#16324A", "#16324A"))):
         y = 152 + n * 108
-        out.append(f'<rect x="50" y="{y}" width="390" height="94" rx="12" fill="#062B27" stroke="{c}" stroke-opacity=".5" stroke-width="2"/>'
-                   f'<text x="72" y="{y + 49}" font-size="44" font-weight="700" fill="{c}">{v}</text><text x="72" y="{y + 80}" font-size="24" fill="#9CC4BD">{label}</text>')
+        out.append(f'<rect x="50" y="{y}" width="390" height="94" rx="10" fill="#FFFFFF" stroke="#9CC6E0" stroke-width="2.5"/>'
+                   f'<text x="72" y="{y + 49}" font-size="44" font-weight="700" fill="{c}">{v}</text><text x="72" y="{y + 80}" font-size="24" fill="#466278">{label}</text>')
     top = max([c for _, c in months] + [1])
     for n, (m, c) in enumerate(months):
         x, h = 486 + n * 56, max(4, 236 * c / top)
-        out.append(f'<rect class="b" style="animation-delay:{n * 0.07:.2f}s" x="{x}" y="{424 - h:.0f}" width="38" height="{h:.0f}" rx="6" fill="url(#h)"/>'
-                   + (f'<text x="{x + 19}" y="{412 - h:.0f}" font-size="21" text-anchor="middle" fill="#F1FFFC">{c}</text>' if c else "")
-                   + f'<text x="{x + 19}" y="454" font-size="20" text-anchor="middle" fill="#9CC4BD">{names[int(m[5:]) - 1]}</text>')
+        out.append(f'<rect class="b" style="animation-delay:{n * 0.07:.2f}s" x="{x}" y="{424 - h:.0f}" width="38" height="{h:.0f}" rx="6" fill="{'#E4002B' if c == top else '#4A83AC'}"/>'
+                   + (f'<text x="{x + 19}" y="{412 - h:.0f}" font-size="21" text-anchor="middle" fill="#16324A">{c}</text>' if c else "")
+                   + f'<text x="{x + 19}" y="454" font-size="20" text-anchor="middle" fill="#466278">{names[int(m[5:]) - 1]}</text>')
     return "".join(out) + "</svg>"
 
 
