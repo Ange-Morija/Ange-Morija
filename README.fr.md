@@ -1,72 +1,52 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg" />
-  <source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="Ange-Morija Kouamenan. Nuage de points d’un camion chargé, long de 13,1 m, coloré selon la hauteur." />
-</picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-mobile.svg" /><source media="(max-width: 600px)" srcset="assets/hero-light-mobile.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" width="100%" alt="Ange-Morija Kouamenan. Nuage de points d’un camion chargé, long de 13,1 m, coloré selon la hauteur." /></picture>
 
-<sub>Un camion vu par deux scanners laser : 3 752 points, colorés selon la hauteur. Traité avec mon <a href="https://github.com/Ange-Morija/Profile_sanner">projet LiDAR</a>, dessiné par <a href="scripts/build_header.py">ce script</a>.</sub>
+### Je mesure des ouvrages, je les modélise et je code les outils pour les exploiter.
 
-Ma formation est le génie civil, et c'est la topographie qui m'a fait entrer dans le bâtiment. Je mesure des ouvrages, je transforme ces mesures en modèles et je développe les outils qui aident à les exploiter.
+<p>
+<a href="https://www.linkedin.com/in/kouamenan-ange-morija/"><img src="assets/button-linkedin.svg" height="38" alt="LinkedIn" /></a>
+<a href="https://github.com/Ange-Morija?tab=repositories"><img src="assets/button-repos-fr.svg" height="38" alt="Tous mes dépôts" /></a>
+<a href="README.md"><img src="assets/button-english.svg" height="38" alt="Read in English" /></a>
+</p>
 
-Depuis novembre 2026, je travaille chez **Artelia**, près de Paris, sur la performance de l'exploitation-maintenance des bâtiments : audits techniques, marchés de maintenance, et ce que disent les données une fois le bâtiment en service. À titre personnel, je développe **Geodemy**, une petite structure consacrée aux nuages de points et au BIM.
+- 🏢 Ingénieur en exploitation-maintenance du bâtiment chez **Artelia**, près de Paris
+- 📐 Géomètre de métier : scan laser, nuages de points, BIM
+- 🛠️ À l'origine de **Geodemy**, petite structure de scan-to-BIM et de nuages de points
+- 🎓 ESTP Paris (génie civil), École des Ponts ParisTech (jumeaux numériques)
+- 🌍 De nationalité ivoirienne, en France, avec des projets pour la Côte d'Ivoire et l'Afrique de l'Ouest
 
-[LinkedIn](https://www.linkedin.com/in/kouamenan-ange-morija/) &nbsp;&nbsp; [Read in English](README.md)
+## Projets
 
-## Du code à lire
+<p>
+<a href="https://github.com/Ange-Morija/bimpy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bimpy-fr-dark.svg" /><img src="assets/card-bimpy-fr-light.svg" width="410" alt="bimpy : outil Python pour maquettes IFC" /></picture></a>
+<a href="https://github.com/Ange-Morija/Profile_sanner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lidar-fr-dark.svg" /><img src="assets/card-lidar-fr-light.svg" width="410" alt="Profils de véhicules au LiDAR : mesure des camions au laser" /></picture></a>
+<a href="https://github.com/Ange-Morija/3d_model_viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-viewer-fr-dark.svg" /><img src="assets/card-viewer-fr-light.svg" width="410" alt="Visionneuse BIM : des maquettes dans le navigateur" /></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-toolkit-fr-dark.svg" /><img src="assets/card-toolkit-fr-light.svg" width="410" alt="Point Cloud Toolkit : outil web pour scans, en développement, code non public" /></picture>
+</p>
 
-### [bimpy](https://github.com/Ange-Morija/bimpy)
+## Aussi en chantier
 
-Un outil Python en ligne de commande pour les maquettes IFC. Il compte les éléments, exporte les propriétés et l'arbre spatial, traite des dossiers entiers et fusionne des maquettes.
+- **Môya**, un assistant d'apprentissage de poche, hors connexion, pour les élèves du secondaire en Afrique (prototype)
+- **Mon Pays Vert**, un observatoire environnemental pour Yamoussoukro (pilote en conception)
+- **Éclairer la ville intelligente**, un livre en deux tomes sur l'éclairage public et la ville connectée (en écriture)
 
-```sh
-python bim.py counts maquette.ifc
-python bim.py extract maquette.ifc --classes IfcWall,IfcDoor
-```
+## Outils
 
-### [Profils de véhicules au LiDAR](https://github.com/Ange-Morija/Profile_sanner)
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-mobile.svg" /><source media="(max-width: 600px)" srcset="assets/stack-light-mobile.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" /><img src="assets/stack-light.svg" width="100%" alt="Outils de développement, de cartographie, de BIM et de capteurs : Python, JavaScript, TypeScript, React, Node.js, PostgreSQL, Docker, QGIS, ArcGIS, Revit, AutoCAD, ESP32, Raspberry Pi, MQTT, InfluxDB, Grafana" /></picture>
 
-Fusionne les passes de deux scanners laser en un nuage de points 3D, puis mesure la longueur, la largeur et la hauteur de chaque véhicule. Le camion ci-dessus est le numéro 21, sur 29.
+## Activité
 
-### [Visionneuse BIM](https://github.com/Ange-Morija/3d_model_viewer)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" /><img src="assets/activity-light.svg" width="100%" alt="Contributions de l’année écoulée, une colonne par jour" /></picture>
 
-Ouvre des maquettes de bâtiments dans le navigateur avec Autodesk Platform Services. Des extensions ajoutent tableaux de données, histogrammes et phasage de chantier.
-
-## En cours
-
-Ce sont des projets personnels, indépendants de mon employeur. Leur code est privé pour l'instant.
-
-| Projet | En bref | Avancement |
-| :--- | :--- | :--- |
-| **Geodemy** | Traitement de nuages de points, plans 2D, scan-to-BIM, contrôle de planéité et formation, à distance | En activité |
-| **Point Cloud Toolkit** | Outil web pour géomètres : nettoyer, segmenter, mesurer et comparer des scans, puis exporter en IFC ou CSV | En développement |
-| **Môya** | Assistant d'apprentissage de poche pour les élèves du secondaire en Afrique. Il fonctionne hors connexion et les aide à raisonner | Prototype |
-| **Mon Pays Vert** | Observatoire environnemental pour Yamoussoukro, qui croise la végétation vue par satellite et des capteurs de terrain | Pilote en conception |
-| **Éclairer la ville intelligente** | Un livre en deux tomes pour ingénieurs, sur l'éclairage public et la ville connectée | En écriture |
-
-## Mes outils
-
-| Domaine | Outils et méthodes |
-| :--- | :--- |
-| Topographie et capture 3D | Station totale, GNSS, scan laser, photogrammétrie, CloudCompare, Register 360, Metashape |
-| BIM et DAO | Revit, IFC, Navisworks, AutoCAD, AutoLISP, Covadis |
-| Cartographie | QGIS, ArcGIS, PostGIS |
-| Logiciel | Python, JavaScript, TypeScript, React, Node.js, PostgreSQL, Docker |
-| Capteurs et commande | ESP32, Raspberry Pi, MQTT, InfluxDB, Grafana, DALI, commande d'éclairage de tunnel |
-
-Je me forme en ce moment à la mesure et vérification des économies d'énergie, à la gestion technique du bâtiment, et à l'extraction de données de DCE par des modèles de langage, avec validation humaine.
-
-## Mon parcours
+<details>
+<summary>Mon parcours</summary>
 
 | Période | Poste |
 | :--- | :--- |
 | Depuis nov. 2026 | Ingénieur en exploitation-maintenance du bâtiment, Artelia |
 | 2026 | Chef de projets, éclairage de tunnels routiers : automatismes, capteurs de luminance, mises en service |
-| 2022 à 2026 | Ingénieur géomètre puis chargé d'affaires, QUARTA : scan laser, plans, maquettes BIM |
+| 2022 à 2026 | Ingénieur géomètre puis chargé d'affaires, QUARTA |
 | 2021 à 2022 | Géomètre, suivi d'ouvrages, SOCOTEC Monitoring |
 
-J'ai étudié le génie civil à l'ESTP Paris et les jumeaux numériques à l'École des Ponts ParisTech, avec pour projet de fin d'études le jumeau numérique d'une gare.
+</details>
 
-De nationalité ivoirienne, je vis en France. À terme, je veux concevoir ces systèmes à l'échelle d'une ville, en Côte d'Ivoire et en Afrique de l'Ouest.
-
-Si vous travaillez sur les nuages de points, le BIM, l'exploitation des bâtiments ou la ville intelligente, [écrivez-moi sur LinkedIn](https://www.linkedin.com/in/kouamenan-ange-morija/).
+<sub>Le camion de la bannière est réel : 3 752 points laser issus de mon <a href="https://github.com/Ange-Morija/Profile_sanner">projet LiDAR</a>, dessinés par <a href="scripts/build_header.py">un script</a>. Mes projets personnels sont indépendants de mon employeur.</sub>
