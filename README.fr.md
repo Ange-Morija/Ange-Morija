@@ -35,7 +35,7 @@
 
 ## Activité
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" /><img src="assets/activity-light.svg" width="100%" alt="Contributions de l’année écoulée, une colonne par jour" /></picture>
+<img src="assets/metrics.svg" width="620" alt="Calendrier des contributions de l’année et langages les plus utilisés" />
 
 <details>
 <summary>Mon parcours</summary>

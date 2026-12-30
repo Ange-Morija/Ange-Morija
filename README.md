@@ -35,7 +35,7 @@
 
 ## Activity
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" /><img src="assets/activity-light.svg" width="100%" alt="Contributions over the last year, one column per day" /></picture>
+<img src="assets/metrics.svg" width="620" alt="Contributions calendar of the last year and most used languages" />
 
 <details>
 <summary>My path so far</summary>
